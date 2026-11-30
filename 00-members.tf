@@ -103,6 +103,7 @@ locals {
     local.hhcm_iit_team,
     local.honu_robotics_team,
     local.hpp_fcl_team,
+    local.humanoid_path_planner_team,
     local.husarion_team,
     local.iceoryx_team,
     local.ifm3d_team,
