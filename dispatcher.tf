@@ -1,8 +1,8 @@
 locals {
   dispatcher_team = [
-    "dennis-wai",
-    "kwehage",
     "PastorD",
+    "dwai-wai",
+    "kwehage",
     "preston-rogers",
   ]
   dispatcher_repositories = [
