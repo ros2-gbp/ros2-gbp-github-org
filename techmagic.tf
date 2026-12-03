@@ -1,7 +1,6 @@
 locals {
   techmagic_team = [
     "Kansea",
-    "XiandiShan",
     "longjie0723",
     "s000ne",
   ]
