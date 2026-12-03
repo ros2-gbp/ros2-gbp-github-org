@@ -145,6 +145,7 @@ locals {
     local.microstrain_team,
     local.minipada_team,
     local.misc_utilities_team,
+    local.miti_team,
     local.mobile_catkin_modules_build_development_tools_team,
     local.mocap_optitrack_team,
     local.moveit_team,

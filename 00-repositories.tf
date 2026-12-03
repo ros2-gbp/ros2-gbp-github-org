@@ -145,6 +145,7 @@ locals {
     local.microstrain_repositories,
     local.minipada_repositories,
     local.misc_utilities_repositories,
+    local.miti_repositories,
     local.mobile_catkin_modules_build_development_tools_repositories,
     local.mocap_optitrack_repositories,
     local.moveit_repositories,
