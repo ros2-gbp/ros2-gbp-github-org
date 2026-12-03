@@ -200,6 +200,7 @@ locals {
     local.py_binding_tools_team,
     local.py_trees_team,
     local.pymoveit_team,
+    local.qerra_core_team,
     local.rai_team,
     local.rainbow_robotics_team,
     local.rclc_team,
