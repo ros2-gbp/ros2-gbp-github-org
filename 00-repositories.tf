@@ -200,6 +200,7 @@ locals {
     local.py_binding_tools_repositories,
     local.py_trees_repositories,
     local.pymoveit_repositories,
+    local.qerra_core_repositories,
     local.rai_repositories,
     local.rainbow_robotics_repositories,
     local.rclc_repositories,
