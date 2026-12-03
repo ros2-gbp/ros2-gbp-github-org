@@ -1,9 +1,9 @@
 locals {
   techmagic_team = [
     "Kansea",
-    "XiandiShan",
     "longjie0723",
     "s000ne",
+    "xds7",
   ]
   techmagic_repositories = [
     "aandd_ekew_driver_py-release",
