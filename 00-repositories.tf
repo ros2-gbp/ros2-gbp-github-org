@@ -103,6 +103,7 @@ locals {
     local.hhcm_iit_repositories,
     local.honu_robotics_repositories,
     local.hpp_fcl_repositories,
+    local.humanoid_path_planner_repositories,
     local.husarion_repositories,
     local.iceoryx_repositories,
     local.ifm3d_repositories,
