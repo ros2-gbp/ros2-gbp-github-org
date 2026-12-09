@@ -106,6 +106,7 @@ locals {
     local.husarion_team,
     local.iceoryx_team,
     local.ifm3d_team,
+    local.igo_nav2_controller_team,
     local.ijnek_team,
     local.ika_rwth_aachen_team,
     local.ikerlan_ker_team,

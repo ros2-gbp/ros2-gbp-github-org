@@ -106,6 +106,7 @@ locals {
     local.husarion_repositories,
     local.iceoryx_repositories,
     local.ifm3d_repositories,
+    local.igo_nav2_controller_repositories,
     local.ijnek_repositories,
     local.ika_rwth_aachen_repositories,
     local.ikerlan_ker_repositories,
