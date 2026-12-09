@@ -215,6 +215,7 @@ locals {
     local.roboception_team,
     local.robot_calibration_team,
     local.robot_localization_team,
+    local.robotiq_team,
     local.robotis_team,
     local.robotont_team,
     local.robotraconteur_team,
