@@ -215,6 +215,7 @@ locals {
     local.roboception_repositories,
     local.robot_calibration_repositories,
     local.robot_localization_repositories,
+    local.robotiq_repositories,
     local.robotis_repositories,
     local.robotont_repositories,
     local.robotraconteur_repositories,
