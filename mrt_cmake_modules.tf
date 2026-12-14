@@ -1,6 +1,8 @@
 locals {
   mrt_cmake_modules_team = [
     "JohannesBeck",
+    "keroe",
+    "orzechow",
     "poggenhans",
   ]
   mrt_cmake_modules_repositories = [
