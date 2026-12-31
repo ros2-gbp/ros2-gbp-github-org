@@ -324,6 +324,7 @@ locals {
     local.watonomous_team,
     local.wep21_team,
     local.wirestead_team,
+    local.wonder_dash_team,
     local.xacro_team,
     local.yukkysaito_team,
     local.zbar_ros_team,

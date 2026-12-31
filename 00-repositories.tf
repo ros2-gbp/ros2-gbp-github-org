@@ -322,6 +322,7 @@ locals {
     local.watonomous_repositories,
     local.wep21_repositories,
     local.wirestead_repositories,
+    local.wonder_dash_repositories,
     local.xacro_repositories,
     local.yukkysaito_repositories,
     local.zbar_ros_repositories,
